@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:00:16.932213+00:00",
+  "generated_at": "2026-12-10T18:33:58.942116+00:00",
   "sources": {
     "futures_logos": "https://www.binance.com/bapi/apex/v1/public/apex/marketing/futures/asset/logo",
     "spot_logos": "https://www.binance.com/bapi/asset/v2/public/asset/asset/get-all-asset",
@@ -17,8 +17,8 @@
     "market_logos"
   ],
   "market_coverage_checked": false,
-  "downloaded": 2,
-  "existing": 2006,
+  "downloaded": 0,
+  "existing": 2008,
   "missing": [
     "CFD",
     "MCAP"
