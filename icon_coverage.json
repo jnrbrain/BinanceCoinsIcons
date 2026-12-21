@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:33:51.748052+00:00",
+  "generated_at": "2026-12-21T10:53:35.126188+00:00",
   "sources": {
     "futures_logos": "https://www.binance.com/bapi/apex/v1/public/apex/marketing/futures/asset/logo",
     "spot_logos": "https://www.binance.com/bapi/asset/v2/public/asset/asset/get-all-asset",
@@ -17,7 +17,7 @@
     "market_logos"
   ],
   "market_coverage_checked": false,
-  "downloaded": 0,
+  "downloaded": 1,
   "existing": 2015,
   "missing": [
     "CFD",
